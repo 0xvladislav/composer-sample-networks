@@ -1,5 +1,5 @@
 {
-  "name": "carauction-network",
+  "name": "org.acme.vehicle.auction",
   "version": "0.0.2",
   "description": "Car Auction Business Network",
   "scripts": {
@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.ibm.com/Blockchain-WW-Labs/CarAuction-Network.git"
+    "url": "https://github.com/fabric-composer/sample-networks.git"
   },
   "keywords": [
     "car",
